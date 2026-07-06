@@ -29,3 +29,6 @@ target/**
 # IJ files
 *.iml
 .idea/**
+
+# Secrets
+.env
